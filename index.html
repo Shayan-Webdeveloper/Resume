@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>My resume (Assignment for Class 3)</title>
+     <style>
+          *{
+               margin: 0;
+               padding: 0;
+               box-sizing: border-box;
+          }
+          html,body{
+               width: 100%;
+               height: 100vh;
+          }
+          .intro{
+               margin-top: 1%;
+               margin-left: 1%;
+               margin-right: 1%;
+               padding-top: 1%;
+               padding-bottom: 1%;
+               background-color: #ebedf1;
+               text-align: center;
+          }
+          .intro>h1{
+               font-size: 40px;
+               color: #242629;
+               font-family:sans-serif;
+               font-weight: 500;
+          }
+          .intro>p{
+               font-size: 18px;
+               letter-spacing: 1.2px;
+               color: #6C6F7D;
+               margin-top: 10px;
+               text-transform: uppercase;
+               font-family: Arial, Helvetica, sans-serif;
+          }
+          .intro>div>p{
+               font-size: 16px;
+               color: #6C6F7D;
+               margin-top: 6px;
+               font-family: Arial, Helvetica, sans-serif;
+          }
+          .Summary{
+               font-family: Arial, Helvetica, sans-serif;
+               text-align: center;
+               background-color: #CBCED3;
+               margin-left: 5%;
+               margin-right: 5%;
+               padding-top: 1%;
+          }
+          .Summary>h3{
+               font-family: sans-serif;
+               font-weight: 500;
+               color: #242629;
+          }
+          .Summary>p{
+               font-size: 16px;
+               color: #6C6F7D;
+               margin-top: 2%;
+               line-height: 1.5;
+               padding-left: 2%;
+               padding-right: 2%;
+               padding-bottom: 2%;
+          }
+          .education{
+               text-align: center;
+               margin-top: 2%;
+               background-color: #ebedf1;
+               margin-left: 5%;
+               margin-right: 5%;
+          }
+          .education>h3{
+               font-family: sans-serif;
+               font-weight: 500;
+               color: #242629;
+          }
+          .E-D{
+               margin-left: 5%;
+               margin-right: 5%;
+               margin-top: 1.6%;
+          }
+          .Degree{
+               font-family: sans-serif;
+               font-weight: bolder;
+          }
+          .School{
+               font-family: sans-serif;
+               color: #848484;
+          }
+          .date{
+               color: #848484;
+               font-family: sans-serif;
+               margin-top: 1%;
+          }
+          .Percentage{
+               margin-top: 1%;
+               margin-left: 1.7%;
+          }
+          .P-C{
+               font-family: sans-serif;
+               font-weight: bolder;
+          }
+          .P-C2{
+               font-family: sans-serif;
+               color: #848484;
+          }
+          .RC{
+               margin-top: 1%;
+          }
+          .R-E{
+               text-align: center;
+               margin-top: 2%;
+               background-color: #ebedf1;
+               margin-left: 5%;
+               margin-right: 5%;
+          }
+          .R-E>h3{
+               font-family: sans-serif;
+               font-weight: 500;
+               color: #242629;
+          }
+          .VTA{
+               margin-left: 5%;
+               margin-right: 5%;
+               margin-top: 1.6%;
+          }
+          .VTA>ul{
+               margin-top: 1%;
+               margin-left: 3%;
+               color: #848484;
+               font-family: sans-serif;
+               line-height: 190%;
+          }
+          .K-S{
+               text-align: center;
+               margin-top: 2%;
+               background-color: #ebedf1;
+               margin-left: 5%;
+               margin-right: 5%;
+          }
+          .K-S>h3{
+               font-family: sans-serif;
+               font-weight: 500;
+               color: #242629;
+          }
+          .H-I{
+               text-align: center;
+               margin-top: 2%;
+               background-color: #ebedf1;
+               margin-left: 5%;
+               margin-right: 5%;
+          }
+          .H-I>h3{
+               font-family: sans-serif;
+               font-weight: 500;
+               color: #242629;
+          }
+          .ul{
+               margin-left: 8%;
+               margin-top: 1.6%;
+               display: flex;
+          }
+          .ul>ul>li{
+               line-height: 200%;
+               color: #848484;
+               font-family: sans-serif;
+          }
+          .ul-2{
+               margin-right: 0;
+               margin-left: 40%;
+          }
+          .H-C{
+               margin-left: 8%;
+               margin-top: 1.6%;
+          }
+          .H-C>ul>li{
+               color: #6C6F7D;
+               line-height: 200%;
+          }
+          .H-C>ul>li>h4{
+               color: #6C6F7D;
+          }
+          .H-C>ul>li>p{
+               color: #848484;
+          }
+          .H-C>ul>li>h4>span{
+               color: #848484;
+               font-weight: normal;
+          }
+          .down{
+               background-color: blue;
+               color: white;
+               padding-top: 0.4%;
+               border-radius: 100%;
+               text-align: center;
+               width: 5%;
+               height: 10%;
+               position: fixed;
+               top: 85%;
+               left: 93%;
+          }
+          .down>a{
+               text-decoration: none;
+               color: white;
+               font-size: 20px;
+          }
+          .up{
+               background-color: blue;
+               color: white;
+               padding-top: 0.4%;
+               border-radius: 100%;
+               text-align: center;
+               width: 5%;
+               height: 10%;
+               position: fixed;
+               top: 85%;
+               left: 2%;
+          }
+          .up>a{
+               text-decoration: none;
+               color: white;
+               font-size: 20px;
+          }
+          </style>
+</head>
+<body>
+     <a href="#down" style="font-weight: bolder; font-size: 35px;"><div class="down">
+↓
+     </div></a>
+     <a href="#up" style="font-weight: bolder; font-size: 35px;">
+     <div class="up">
+↑
+     </div></a>
+     <div class="intro" id="up">
+          <h1>M. Shayan Mohsin</h1>
+          <p>entry - level resume</p>
+          <br>
+          <div>
+               <p><a href="tel: +92 311785772" style="text-decoration: none; color: #6C6F7D;">0311-7865772</a>&nbsp; | &nbsp;Nazimabad No. 3 Karachi&nbsp; | &nbsp;<a href="mailto:shayandec2@gmail.com" style="text-decoration: none; color: #6C6F7D;">shayandec2@gmail.com</a></p>
+          </div>
+     </div>
+     <div class="Summary">
+<h3>Summary</h3>
+<p>Passionate Technology Assistant skilled at troubleshooting and repairing digital devices. Excllent people skills from
+     managing the tech support desk at Sattle Community Center. Looking to secure an entry-level position in retail where
+     I can utilize my strong customer service skills and technical knowledge to enhance the customers experience and
+     contribute positively to the team.
+</p>
+     </div>
+     <div class="education">
+          <h3>Education</h3>
+     </div>
+     <div class="E-D">
+          <span class="Degree">Matric Degree in Computer Science |</span> <span class="School">S.M. Public School</span>
+          <br>
+          <p class="date">August 2025 | Karachi, PK</p>
+          <div class="Percentage">
+               <span class="P-C">Percentage:</span> <span class="P-C2">87.18%</span>
+               <br>
+               <div class="RC"><span class="P-C">Relevant Coursework:</span> <span class="P-C2">Implementation of Contemporary Business Practices</span></div>
+               <div class="RC"><span class="P-C">Dissertation Title:</span> <span class="P-C2">Federal & State Business Law & Regulations, Introduce to HR Theory & Practices , Company Diversity and inclusion, Introduce to Employer Contact Law</span></div>
+          
+          </div>
+          
+     </div>
+     <div class="R-E">
+          <h3>Relevant Experience</h3>
+     </div>
+     <div class="VTA">
+          <span class="Degree">Volunteer Technology Assistant |</span> <span class="School">Seattle Community Center</span>     
+                    <br>
+          <p class="date">August 2025-Present | Karachi, PK</p>
+          <ul>
+               <li>Set up and repair technology devices for community members</li>
+               <li>Manage service queues, ensuring community members recieve timely updates on service status</li>
+               <li>Engage with diverse clients to understand technologgy issues</li>
+               <li>Document detailed notes and estimate completion times</li>
+          </ul>
+     </div>
+     <div class="K-S">
+          <h3>Key Skills</h3>
+     </div>
+     <div class="ul">
+          <ul>
+               <li>Customer Service</li>
+               <li>Team Collaboration</li>
+               <li>Troubleshooting</li>
+               <li>Multitasking</li>
+          </ul>
+          <ul class="ul-2">
+               <li>Organizing and scheduling</li>
+               <li>Time management</li>
+               <li>Verbal Communication</li>
+          </ul>
+     </div>
+     <div class="H-I">
+          <h3>Hobbies & Interests</h3>
+     </div>
+     <div class="H-C" id="down">
+          <ul>
+               <li><h4>Coding: <span>Recently completed a short course for coding</span></h4></li>
+               <li><h4>Digital art:<span>Create unique illustrations using Adobe Fresco</span></h4></li>
+               <li><h4>Cricket:<span>Play for a local team</span></h4></li>
+          </ul>
+     </div>
+</body>
+</html>
